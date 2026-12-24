@@ -1,0 +1,12 @@
+[package]
+name = "render"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Renders em.md into template.html for the web version of the resume."
+
+[dependencies]
+pulldown-cmark = { version = "0.13.6", default-features = false, features = ["html"] }
+
+[profile.release]
+strip = true
