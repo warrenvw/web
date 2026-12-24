@@ -11,6 +11,7 @@ fail() { echo "FAIL: $*" >&2; exit 1; }
 # Pages are rendered where the URL space expects them.
 [[ -f site/index.html ]]                           || fail "site/index.html missing"
 [[ -f site/warren/index.html ]]                    || fail "site/warren/index.html missing"
+[[ -f site/warren/sw/index.html ]]                 || fail "software page missing"
 
 # No Markdown sources and no template in the published site.
 [[ -z "$(find site -name '*.md')" ]]               || fail "a .md file was copied into site/"

@@ -1,3 +1,9 @@
 [build]
   command = "./build.sh"
   publish = "site"
+
+# The software page used to live at /sw/.
+[[redirects]]
+  from = "/sw"
+  to = "/warren/sw/"
+  status = 301
