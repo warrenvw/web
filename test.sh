@@ -15,6 +15,7 @@ fail() { echo "FAIL: $*" >&2; exit 1; }
 # No Markdown sources and no template in the published site.
 [[ -z "$(find site -name '*.md')" ]]               || fail "a .md file was copied into site/"
 [[ ! -e site/_assets/template.html ]]              || fail "template.html was copied into site/"
+[[ ! -e site/_assets/template-home.html ]]         || fail "template-home.html was copied into site/"
 
 # Other files are copied unchanged; the stylesheet and fonts are served from /_assets/.
 cmp -s public/favicon.ico site/favicon.ico         || fail "favicon.ico not copied unchanged"
@@ -26,6 +27,15 @@ for page in $(find site -name '*.html'); do
   grep -q 'href="/_assets/style.css"' "$page"      || fail "$page does not link the shared stylesheet"
   grep -q '<title>.\+</title>' "$page"             || fail "$page has no title"
   grep -q '{{' "$page"                             && fail "$page has an unfilled placeholder"
+done
+
+# Every page except the home page has the site footer.
+for page in $(find site -name '*.html'); do
+  if [[ "$page" == site/index.html ]]; then
+    if grep -q '<footer' "$page"; then fail "the home page has a footer"; fi
+  else
+    grep -q '<footer class="site">' "$page"        || fail "$page has no footer"
+  fi
 done
 
 # A page without a # heading fails the build.

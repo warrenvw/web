@@ -21,6 +21,24 @@ body {
 }
 main { max-width: 40rem; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; }
 
+/* Site footer, from the template. Same column as main. */
+.site {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+  font-size: 1rem;
+  color: var(--muted);
+}
+.site nav { display: flex; gap: 1.25rem; }
+.site a { color: inherit; text-decoration: none; }
+.site a:hover { color: var(--accent); text-decoration: underline; }
+footer.site { padding-bottom: 3rem; }
+
+
 h1 {
   font-family: var(--serif);
   font-weight: 700;
