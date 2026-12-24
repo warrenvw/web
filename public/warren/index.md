@@ -18,6 +18,7 @@ I enjoy telling stories on film. Each shot, cut, and sound choice serves the sto
 
 - **Regenerative farming:** food grown in ways that rebuild the land.
 - **Minimalism and hygge:** a calm, warm home with fewer, better things.
+- **Off-grid living and tiny homes:** small, well-designed homes that make their own power and need very little.
 - **Architecture and design:** Scandinavian design, and buildings and objects where form follows use.
 - **Woodworking:** turning raw wood into pieces built to last.
 - **Economics and personal finance:** the big picture of money, and the everyday habits that build security.
