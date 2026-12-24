@@ -1,0 +1,50 @@
+/* Shared stylesheet for every page on the site. Body: Source Sans 3. Headings: system serif. */
+@font-face { font-family: "Source Sans 3"; src: url("fonts/SourceSans3-Regular.otf"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Source Sans 3"; src: url("fonts/SourceSans3-It.otf");      font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Source Sans 3"; src: url("fonts/SourceSans3-Bold.otf");    font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Source Sans 3"; src: url("fonts/SourceSans3-BoldIt.otf");  font-weight: 700; font-style: italic; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --paper: #faf8f4;
+  --ink: #2b2622;
+  --muted: #6b645c;
+  --accent: #3d5a45;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Charter, Georgia, serif;
+}
+
+body {
+  margin: 0;
+  font: 18px/1.65 "Source Sans 3", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+main { max-width: 40rem; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; }
+
+h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(1.75rem, 9vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.75rem;
+}
+h1 + p { font-size: 1.3rem; color: var(--muted); margin: 0 0 2rem; }
+h1 + p strong { font-weight: 400; }
+h2 {
+  font-family: var(--serif);
+  color: var(--accent);
+  font-size: 1.6rem;
+  line-height: 1.2;
+  margin: 2.75rem 0 0.75rem;
+}
+h3 { font-family: var(--serif); font-size: 1.2rem; margin: 1.5rem 0 0.1rem; }
+h3 + p { margin-top: 0; }
+p { margin: 0.75rem 0; }
+ul { margin: 0.75rem 0; padding-left: 1.4rem; }
+li { margin: 0.4rem 0; }
+a { color: var(--accent); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+img { max-width: 100%; height: auto; }
+/* Header photo: <img class="hero" src="..." alt="..."> above the heading. */
+img.hero { display: block; width: 100%; aspect-ratio: 3 / 1; object-fit: cover; border-radius: 4px; margin: 0 0 2rem; }
