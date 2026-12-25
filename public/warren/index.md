@@ -2,7 +2,7 @@
 
 **Software engineer and filmmaker**
 
-Hi, I'm Warren, a craftsman at heart. I build software and make films. I care about well-made things and admire mastery in any field.
+Hi, I'm Warren, a craftsman at heart. I build software and make films.
 
 ## Software engineering
 
