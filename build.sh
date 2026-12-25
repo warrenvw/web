@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds the published site into site/ from public/:
 #   public/**/*.md                -> site/**/*.html, rendered into public/_assets/template.html
-#   public/index.md               -> the same, but into template-home.html (no footer)
+#   public/index.md               -> the same, but into template-home.html (no header or footer)
 #   public/_assets/template*.html -> not copied (they are only page templates)
 #   everything else in public/    -> copied as-is (images, icons, the stylesheet, fonts)
 # Netlify publishes only site/. Runs the same way locally and on Netlify.

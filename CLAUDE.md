@@ -19,8 +19,8 @@ public/                      everything Warren writes; mirrors the site's URLs
   warren/writing/index.md    -> /warren/writing/ (list of posts, newest first, edited by hand)
   warren/writing/<slug>/index.md -> /warren/writing/<slug>/ (one post, with its images beside it)
   warren/*.md                -> /warren/<name>.html
-  _assets/template.html      page template ({{title}} and {{content}}), with the footer
-  _assets/template-home.html the same without the footer, used only for /
+  _assets/template.html      page template ({{title}} and {{content}}), with the header and footer
+  _assets/template-home.html the same without them, used only for /
   _assets/style.css          the one shared stylesheet, served at /_assets/style.css
   _assets/fonts/             Source Sans 3 (OFL license is LICENSE.txt, not .md)
   favicon*, site.webmanifest, ...  copied as-is

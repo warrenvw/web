@@ -38,12 +38,17 @@ for page in $(find site -name '*.html'); do
   grep -q '{{' "$page"                             && fail "$page has an unfilled placeholder"
 done
 
-# Every page except the home page has the site footer.
+# Every page except the home page has the site header, with its links, and the site footer.
 for page in $(find site -name '*.html'); do
   if [[ "$page" == site/index.html ]]; then
     if grep -q '<footer' "$page"; then fail "the home page has a footer"; fi
+    if grep -q '<header' "$page"; then fail "the home page has a header"; fi
   else
     grep -q '<footer class="site">' "$page"        || fail "$page has no footer"
+    header="$(sed -n '/<header class="site">/,/<\/header>/p' "$page")"
+    for link in /warren/ /warren/sw/ /warren/writing/; do
+      grep -q "href=\"$link\"" <<<"$header"       || fail "$page has no header link to $link"
+    done
   fi
 done
 
