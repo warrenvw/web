@@ -12,6 +12,14 @@ fail() { echo "FAIL: $*" >&2; exit 1; }
 [[ -f site/index.html ]]                           || fail "site/index.html missing"
 [[ -f site/warren/index.html ]]                    || fail "site/warren/index.html missing"
 [[ -f site/warren/sw/index.html ]]                 || fail "software page missing"
+[[ -f site/warren/writing/index.html ]]               || fail "writing page missing"
+[[ -f site/warren/writing/learning-is-hard/index.html ]] || fail "first post missing"
+
+# The writing page links to every post.
+for post in site/warren/writing/*/index.html; do
+  slug="$(basename "$(dirname "$post")")"
+  grep -q "href=\"$slug/index.html\"" site/warren/writing/index.html || fail "the writing page does not link to $slug"
+done
 
 # No Markdown sources and no template in the published site.
 [[ -z "$(find site -name '*.md')" ]]               || fail "a .md file was copied into site/"

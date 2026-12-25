@@ -49,6 +49,7 @@ h1 {
 }
 h1 + p { font-size: 1.3rem; color: var(--muted); margin: 0 0 2rem; }
 h1 + p strong { font-weight: 400; }
+h1 + ul { margin-top: 2rem; }
 h2 {
   font-family: var(--serif);
   color: var(--accent);
