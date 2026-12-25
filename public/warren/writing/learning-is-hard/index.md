@@ -6,9 +6,9 @@ In my first year at [UBC](https://www.ubc.ca/), I was part of the [Science One](
 
 I've thought about that many times in the thirty years since. Understanding something is deeply satisfying. Getting there, however, takes work.
 
-I've passed that phrase on to my three kids. I share it with them when they're struggling to learn something, as a reminder to push through the difficult parts. They've seen for themselves that the effort pays off.
+When my three kids are struggling to learn something, I share that phrase with them as a reminder to keep going when it gets hard. They've seen for themselves that the effort pays off.
 
-I've become increasingly concerned that we're finding ways to skip that work.
+What concerns me is that we're finding more and more ways to skip that work.
 
 We have become remarkably good at getting answers. Search engines, tutorials, summaries, and now AI systems make it possible to retrieve or generate an explanation for almost anything.
 
