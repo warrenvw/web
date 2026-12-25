@@ -46,7 +46,7 @@ Lars Faye discusses this problem in his essay [AI Coding will Prevent Expertise]
 
 The same question applies outside software. We need people who can reason through difficult problems, recognize errors, and make sound judgments when information is incomplete. Those abilities have to be developed. They don't come automatically with access to better tools.
 
-Researchers at MIT have called this [**cognitive debt**](https://arxiv.org/abs/2506.08872), and the name fits.
+Researchers at MIT have called this [cognitive debt](https://arxiv.org/abs/2506.08872), and the name fits.
 
 Technical debt is the cost of taking shortcuts in software development. A shortcut may save time today but make future changes more difficult. Cognitive debt is similar: we save effort now by avoiding the work required to understand something, but may pay for it later when we need knowledge or judgment we never developed.
 
