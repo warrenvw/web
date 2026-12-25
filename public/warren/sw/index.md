@@ -2,7 +2,7 @@
 
 **I build the platforms other engineers depend on.**
 
-I've been doing this for 25+ years, as a principal engineer and as an engineering director. These are some of the things I've enjoyed building. A concise work history is on [LinkedIn](https://www.linkedin.com/in/warrenvw/), and you can request my [engineering](mailto:sw@vanwinckel.com?subject=Engineering%20resume%20request) or [management](mailto:sw@vanwinckel.com?subject=Engineering%20management%20resume%20request) resume for the details.
+I've been doing this for 25+ years, most recently as a principal engineer and an engineering director. These are some of the things I've enjoyed building. A concise work history is on [LinkedIn](https://www.linkedin.com/in/warrenvw/), and you can request my [engineering](mailto:sw@vanwinckel.com?subject=Engineering%20resume%20request) or [management](mailto:sw@vanwinckel.com?subject=Engineering%20management%20resume%20request) resume for the details.
 
 ## One path to many AI models
 
